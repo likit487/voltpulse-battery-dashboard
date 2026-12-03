@@ -1,0 +1,35 @@
+{
+  "name": "smart-battery-health-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Professional IoT battery health monitoring dashboard with simulation mode and ESP32-ready backend",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "server": "node backend/server.js",
+    "dev:all": "concurrently -n WEB,API -c cyan,green \"npm run dev\" \"npm run server\"",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "recharts": "^2.15.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "playwright-core": "^1.65.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}
